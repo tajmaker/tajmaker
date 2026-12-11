@@ -2,6 +2,10 @@
   <img src="./tajmaker-banner.png" alt="Sukhrob Mansurov — tajmaker | Software Engineer · Applied AI · Open Source" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/sukhrob-mansurov-85b237395/">LinkedIn</a>
+</p>
+
 I build end-to-end software systems, combining engineering, emerging technologies, and practical business needs.
 
 My work spans system architecture, application development, data processing, geospatial technologies, and AI-powered automation.
