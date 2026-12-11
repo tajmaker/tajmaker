@@ -1,39 +1,39 @@
 # Sukhrob Mansurov
 
-**Software Developer · Geospatial Technologies · Open Source · Applied AI**
+**Software Engineering · Applied AI · Open Source**
 
-I work on web applications and geospatial systems, with a focus on interactive maps, routing, navigation, and practical AI integration.
+I build end-to-end software systems, combining engineering, emerging technologies, and practical business needs.
 
-## Areas of focus
+My work spans system architecture, application development, data processing, geospatial technologies, and AI-powered automation.
 
-- **Geospatial:** map rendering, spatial data, routing and navigation.
-- **Web development:** Vue, TypeScript, JavaScript, and API integration.
-- **Applied AI:** local language models, tool-using assistants, and evaluation workflows.
-- **Open source:** bug reproduction, targeted fixes, regression tests, and upstream collaboration.
+## Engineering Focus
 
-## Open-source contributions
+- **Software Engineering** — designing, developing, and integrating end-to-end software systems.
+- **Applied AI** — local AI deployment, model training, intelligent agents, and business process automation.
+- **Geospatial & Mobility** — mapping technologies, routing engines, real-time data processing, and 3D visualization.
+- **Research & Development** — exploring new technologies, prototyping solutions, and solving complex engineering problems.
+- **Open Source** — contributing fixes, regression tests, and improvements to existing software projects.
 
-### Merged
+## Open Source
 
-| Project | Contribution |
-| --- | --- |
-| Ferrostar | [Avoid cloning OSRM leg annotations for each route step — #1020](https://github.com/stadiamaps/ferrostar/pull/1020) |
+Contributing to projects across mapping, navigation, visualization, and AI:
 
-### Selected work under review
+MapLibre · Valhalla · Ferrostar · deck.gl · Ollama
 
-| Project | Contribution |
-| --- | --- |
-| MapLibre Native | [MSVC compiler compatibility — #5263](https://github.com/maplibre/maplibre-native/pull/5263) |
-| MapLibre GL JS | [Preserve camera zoom when terrain data arrives — #9303](https://github.com/maplibre/maplibre-gl-js/pull/9303) |
-| Valhalla | [Platform-independent graph tile checksums — #6591](https://github.com/valhalla/valhalla/pull/6591) |
-| Valhalla | [Fractional indoor level precision — #6588](https://github.com/valhalla/valhalla/pull/6588) |
-| deck.gl | [Shadow settings inheritance in composite layers — #11585](https://github.com/visgl/deck.gl/pull/11585) |
-| Ollama | [Default model tag normalization — #20037](https://github.com/ollama/ollama/pull/20037) |
+[Explore my public contributions](https://github.com/pulls?q=is%3Apr+author%3Atajmaker+is%3Apublic+-user%3Atajmaker) · [Merged contributions](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Atajmaker+is%3Apublic+-user%3Atajmaker)
 
-[All public pull requests](https://github.com/pulls?q=is%3Apr+author%3Atajmaker+is%3Apublic+-user%3Atajmaker)
+<!-- merged-contributions:start -->
+### Selected merged contributions
 
-## Technologies I work with
+- **Ferrostar** — [Avoid cloning OSRM leg annotations for each route step (#1020)](https://github.com/stadiamaps/ferrostar/pull/1020)
+<!-- merged-contributions:end -->
 
-`Vue` · `TypeScript` · `JavaScript` · `Python` · `PostgreSQL` · `PostGIS` · `MapLibre` · `Git` · `GitHub Actions`
+## Engineering Philosophy
 
-I use AI-assisted development tools and aim to validate changes through reproducible tests, code review, and transparent disclosure in upstream contributions.
+- Understand the problem before choosing the technology.
+- Build solutions that address real-world needs.
+- Validate changes through testing and reproducible results.
+- Favor maintainability, reliability, and long-term value.
+- Keep learning, experimenting, and improving.
+
+I use AI-assisted engineering tools with an emphasis on verification, transparency, and responsible development.
