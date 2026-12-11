@@ -1,6 +1,6 @@
-# Sukhrob Mansurov
-
-**Software Engineering · Applied AI · Open Source**
+<p align="center">
+  <img src="./tajmaker-banner.png" alt="Sukhrob Mansurov — tajmaker | Software Engineer · Applied AI · Open Source" width="100%" />
+</p>
 
 I build end-to-end software systems, combining engineering, emerging technologies, and practical business needs.
 
