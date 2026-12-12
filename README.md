@@ -30,6 +30,7 @@ MapLibre · Valhalla · Ferrostar · deck.gl · Ollama
 ### Selected merged contributions
 
 - **Ferrostar** — [Avoid cloning OSRM leg annotations for each route step (#1020)](https://github.com/stadiamaps/ferrostar/pull/1020)
+- **Valhalla** — [Account for walking speed when sizing the isochrone grid (#6561)](https://github.com/valhalla/valhalla/pull/6561)
 <!-- merged-contributions:end -->
 
 ## Engineering Philosophy
