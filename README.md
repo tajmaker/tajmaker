@@ -31,6 +31,7 @@ MapLibre · Valhalla · Ferrostar · deck.gl · Ollama
 
 - **Ferrostar** — [Avoid cloning OSRM leg annotations for each route step (#1020)](https://github.com/stadiamaps/ferrostar/pull/1020)
 - **Valhalla** — [Account for walking speed when sizing the isochrone grid (#6561)](https://github.com/valhalla/valhalla/pull/6561)
+- **deck.gl** — [Inherit shadowEnabled in composite sublayers (#11585)](https://github.com/visgl/deck.gl/pull/11585)
 <!-- merged-contributions:end -->
 
 ## Engineering Philosophy
